@@ -1,0 +1,100 @@
+{
+  "decks": [
+    {
+      "id": "animals",
+      "title": "Тварини (Animals)",
+      "age": "3–7 років",
+      "color": "#1B4D3E",
+      "cards": [
+        { "en": "Cat", "phonetic": "[kæt]", "ua": "Кіт", "example": "The cat sleeps on the sofa.", "icon": "cat" },
+        { "en": "Dog", "phonetic": "[dɒɡ]", "ua": "Собака", "example": "My dog likes to run in the park.", "icon": "dog" },
+        { "en": "Fox", "phonetic": "[fɒks]", "ua": "Лисиця", "example": "The red fox jumps fast.", "icon": "fox" },
+        { "en": "Bear", "phonetic": "[beə(r)]", "ua": "Ведмідь", "example": "A big brown bear eats berries.", "icon": "bear" },
+        { "en": "Rabbit", "phonetic": "[ˈræbɪt]", "ua": "Кролик", "example": "The white rabbit eats a carrot.", "icon": "rabbit" },
+        { "en": "Owl", "phonetic": "[aʊl]", "ua": "Сова", "example": "The owl wakes up at night.", "icon": "owl" },
+        { "en": "Duck", "phonetic": "[dʌk]", "ua": "Качка", "example": "Five yellow ducks swim in the pond.", "icon": "duck" },
+        { "en": "Lion", "phonetic": "[ˈlaɪən]", "ua": "Лев", "example": "The lion is the king of animals.", "icon": "lion" }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Кольори та форми (Colors)",
+      "age": "3–6 років",
+      "color": "#D95D24",
+      "cards": [
+        { "en": "Red", "phonetic": "[red]", "ua": "Червоний", "example": "I have a red apple.", "swatch": "#D9381E" },
+        { "en": "Blue", "phonetic": "[bluː]", "ua": "Синій", "example": "Look at the blue sky!", "swatch": "#1D6FA5" },
+        { "en": "Green", "phonetic": "[ɡriːn]", "ua": "Зелений", "example": "The frog is green.", "swatch": "#2E7D32" },
+        { "en": "Yellow", "phonetic": "[ˈjeləʊ]", "ua": "Жовтий", "example": "The warm sun is yellow.", "swatch": "#EAB308" },
+        { "en": "Orange", "phonetic": "[ˈɒrɪndʒ]", "ua": "Помаранчевий", "example": "She wears an orange hat.", "swatch": "#EA580C" },
+        { "en": "White", "phonetic": "[waɪt]", "ua": "Білий", "example": "Snow is cold and white.", "swatch": "#F3F4F6" },
+        { "en": "Circle", "phonetic": "[ˈsɜːkl]", "ua": "Коло", "example": "Draw a big circle on paper.", "icon": "circle" },
+        { "en": "Star", "phonetic": "[stɑː(r)]", "ua": "Зірка", "example": "I see a bright star.", "icon": "star" }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Їжа та фрукти (Food)",
+      "age": "4–9 років",
+      "color": "#B45309",
+      "cards": [
+        { "en": "Apple", "phonetic": "[ˈæpl]", "ua": "Яблуко", "example": "An apple a day keeps the doctor away.", "icon": "apple" },
+        { "en": "Banana", "phonetic": "[bəˈnɑːnə]", "ua": "Банан", "example": "Monkeys love sweet bananas.", "icon": "banana" },
+        { "en": "Bread", "phonetic": "[bred]", "ua": "Хліб", "example": "Fresh bread smells great.", "icon": "bread" },
+        { "en": "Milk", "phonetic": "[mɪlk]", "ua": "Молоко", "example": "I drink warm milk in the morning.", "icon": "milk" },
+        { "en": "Cheese", "phonetic": "[tʃiːz]", "ua": "Сир", "example": "The mouse likes yellow cheese.", "icon": "cheese" },
+        { "en": "Water", "phonetic": "[ˈwɔːtə(r)]", "ua": "Вода", "example": "Please give me a glass of water.", "icon": "water" },
+        { "en": "Strawberry", "phonetic": "[ˈstrɔːbəri]", "ua": "Полуниця", "example": "Summer strawberries are sweet.", "icon": "berry" },
+        { "en": "Egg", "phonetic": "[eɡ]", "ua": "Яйце", "example": "We cook eggs for breakfast.", "icon": "egg" }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Сім'я та дім (Family)",
+      "age": "4–8 років",
+      "color": "#0F766E",
+      "cards": [
+        { "en": "Mother", "phonetic": "[ˈmʌðə(r)]", "ua": "Мама", "example": "My mother reads me a book.", "icon": "heart" },
+        { "en": "Father", "phonetic": "[ˈfɑːðə(r)]", "ua": "Тато", "example": "My father plays football with me.", "icon": "shield" },
+        { "en": "Sister", "phonetic": "[ˈsɪstə(r)]", "ua": "Сестра", "example": "My little sister likes drawing.", "icon": "smile" },
+        { "en": "Brother", "phonetic": "[ˈbrʌðə(r)]", "ua": "Брат", "example": "My brother rides a bike.", "icon": "bike" },
+        { "en": "Home", "phonetic": "[həʊm]", "ua": "Дім", "example": "We feel safe at home.", "icon": "home" },
+        { "en": "Room", "phonetic": "[ruːm]", "ua": "Кімната", "example": "This is my cozy room.", "icon": "bed" },
+        { "en": "Toy", "phonetic": "[tɔɪ]", "ua": "Іграшка", "example": "Put the toy in the box.", "icon": "cube" },
+        { "en": "Friend", "phonetic": "[frend]", "ua": "Друг", "example": "Oleg is my best friend.", "icon": "users" }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "Дії та рух (Actions)",
+      "age": "5–10 років",
+      "color": "#1E40AF",
+      "cards": [
+        { "en": "Run", "phonetic": "[rʌn]", "ua": "Бігати", "example": "Can you run fast?", "icon": "run" },
+        { "en": "Jump", "phonetic": "[dʒʌmp]", "ua": "Стрибати", "example": "Jump high like a kangaroo!", "icon": "jump" },
+        { "en": "Swim", "phonetic": "[swɪm]", "ua": "Плавати", "example": "Fish can swim in the sea.", "icon": "swim" },
+        { "en": "Read", "phonetic": "[riːd]", "ua": "Читати", "example": "We read English stories together.", "icon": "book" },
+        { "en": "Speak", "phonetic": "[spiːk]", "ua": "Говорити", "example": "I speak English every day.", "icon": "mic" },
+        { "en": "Sing", "phonetic": "[sɪŋ]", "ua": "Співати", "example": "Let's sing a happy song!", "icon": "music" },
+        { "en": "Draw", "phonetic": "[drɔː]", "ua": "Малювати", "example": "I draw a green tree.", "icon": "pen" },
+        { "en": "Sleep", "phonetic": "[sliːp]", "ua": "Спати", "example": "Time to sleep at nine o'clock.", "icon": "moon" }
+      ]
+    },
+    {
+      "id": "school",
+      "title": "Школа та світ (School & World)",
+      "age": "7–12 років",
+      "color": "#123524",
+      "cards": [
+        { "en": "Book", "phonetic": "[bʊk]", "ua": "Книга", "example": "Open your English book.", "icon": "book" },
+        { "en": "Backpack", "phonetic": "[ˈbækpæk]", "ua": "Рюкзак", "example": "My backpack is ready for school.", "icon": "bag" },
+        { "en": "Teacher", "phonetic": "[ˈtiːtʃə(r)]", "ua": "Вчитель", "example": "Our teacher explains clearly.", "icon": "award" },
+        { "en": "Lesson", "phonetic": "[ˈlesn]", "ua": "Урок", "example": "The online lesson lasts 25 minutes.", "icon": "clock" },
+        { "en": "Question", "phonetic": "[ˈkwestʃən]", "ua": "Питання", "example": "Ask a question if you are not sure.", "icon": "help" },
+        { "en": "Answer", "phonetic": "[ˈɑːnsə(r)]", "ua": "Відповідь", "example": "That is the right answer!", "icon": "check" },
+        { "en": "World", "phonetic": "[wɜːld]", "ua": "Світ", "example": "English connects the whole world.", "icon": "globe" },
+        { "en": "Travel", "phonetic": "[ˈtrævl]", "ua": "Подорожувати", "example": "We love to travel by train.", "icon": "plane" }
+      ]
+    }
+  ]
+}

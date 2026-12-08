@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEFR Kids Flashcards (Pre-A1 to A2) — Printable A4 &amp; Spaced-Repetition Trainer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <div>
+        <span class="badge">MIT Open Source · Pre-A1 — A2</span>
+        <h1>CEFR Kids English Flashcards (Ages 4–12)</h1>
+        <p class="subtitle">48 bilingual English–Ukrainian cards across 6 everyday topics. Practice spaced repetition in your browser or print clean dashed A4 cut-out sheets.</p>
+      </div>
+      <div class="header-actions">
+        <button id="printSheetBtn" class="btn btn-primary" type="button">Print A4 Sheet</button>
+        <a class="btn btn-secondary" href="pdf/cefr_kids_flashcards_a4.pdf" download>Download 7-Page PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls no-print" aria-label="Deck selector and spaced repetition stats">
+      <div id="deckTabs" class="deck-tabs" role="tablist" aria-label="Topic decks"></div>
+      <div class="pile-stats" aria-live="polite">
+        <span class="pill pill-again">Again: <strong id="countAgain">0</strong></span>
+        <span class="pill pill-good">Good: <strong id="countGood">0</strong></span>
+        <span class="pill pill-easy">Easy: <strong id="countEasy">0</strong></span>
+      </div>
+    </section>
+
+    <section class="trainer-stage no-print" aria-label="Interactive flashcard trainer">
+      <div id="activeCard" class="flashcard" tabindex="0" role="button" aria-pressed="false" aria-label="Flip flashcard">
+        <div class="flashcard-meta">
+          <span id="cardTopicLabel" class="topic-label"></span>
+          <span id="cardProgress" class="progress-label">1 / 8</span>
+        </div>
+        <div class="flashcard-body">
+          <div id="cardSwatch" class="color-swatch" hidden></div>
+          <h2 id="cardWord" class="word-en"></h2>
+          <p id="cardPhonetic" class="phonetic"></p>
+          <div id="cardBack" class="card-back" hidden>
+            <p id="cardTranslation" class="word-ua"></p>
+            <p id="cardExample" class="example"></p>
+          </div>
+        </div>
+        <p class="flip-hint">Click card or press Space to flip</p>
+      </div>
+
+      <div class="trainer-actions">
+        <button id="speakBtn" class="btn btn-outline" type="button">Pronounce (EN)</button>
+        <button id="flipBtn" class="btn btn-outline" type="button">Show Answer</button>
+        <button id="rateAgainBtn" class="btn btn-again" type="button">Again</button>
+        <button id="rateGoodBtn" class="btn btn-good" type="button">Good</button>
+        <button id="rateEasyBtn" class="btn btn-easy" type="button">Easy</button>
+      </div>
+      <p id="speechStatus" class="speech-status" aria-live="polite"></p>
+    </section>
+
+    <section class="print-section" aria-label="Printable A4 deck preview">
+      <div class="sheet-heading">
+        <h2 id="sheetTitle"></h2>
+        <span id="sheetAge" class="sheet-age"></span>
+      </div>
+      <div id="printGrid" class="a4-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>Maintained by <a href="https://englishschoolua.com/en/" rel="noopener">English School UA</a> · Interactive audio version &amp; full kids guide: <a href="https://englishschoolua.com/en/english-flashcards/" rel="noopener">Free Printable CEFR Flashcards</a></p>
+    </div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
